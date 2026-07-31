@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Darling Wai Khaing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel+Decorative:wght@700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="app" class="app-shell">
+      <div id="petalLayer" class="petal-layer" aria-hidden="true"></div>
+
+      <section id="landingScreen" class="screen landing-screen active" aria-label="Proposal envelope">
+        <div class="landing-content">
+          <h1 class="landing-title">My Darling Wai Khaing</h1>
+          <button id="openProposal" class="postcard-button" type="button" aria-label="Open proposal">
+            <img src="image/wedding postcard.png" alt="Wedding postcard" class="postcard-image" />
+          </button>
+          <p class="tap-copy">tap to open propose</p>
+        </div>
+      </section>
+
+      <section id="proposalScreen" class="screen proposal-screen" aria-label="Marriage proposal">
+        <article class="proposal-card glass-card">
+          <p class="eyebrow">Forever starts with one tiny yes</p>
+          <h2>Will you marry me, Wai Wai Khaing?</h2>
+          <p>
+            I choose your laugh, your heart, your hand, and every ordinary day that becomes beautiful
+            because you are there.
+          </p>
+          <div class="proposal-actions">
+            <button id="yesButton" class="primary-button" type="button">
+              <i data-lucide="heart"></i>
+              Yes
+            </button>
+            <button id="noButton" class="secondary-button no-button" type="button">No</button>
+          </div>
+        </article>
+      </section>
+
+      <section id="selectionScreen" class="screen selection-screen" aria-live="polite">
+        <div class="selection-shell glass-card">
+          <div class="selection-header">
+            <p id="selectionStep" class="eyebrow">Step 1 of 5</p>
+            <h2 id="selectionTitle">Choose Our Wedding Date</h2>
+            <p id="selectionHint">Pick the day you want our forever celebration to begin.</p>
+          </div>
+          <div id="selectionGrid" class="selection-grid"></div>
+          <div class="selection-footer">
+            <div id="selectionDots" class="selection-dots" aria-hidden="true"></div>
+            <button id="continueButton" class="primary-button" type="button" disabled>
+              <span>Continue</span>
+              <i data-lucide="arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="loadingScreen" class="screen loading-screen" aria-label="Preparing invitation">
+        <div id="heartField" class="heart-field" aria-hidden="true"></div>
+        <div class="loading-center">
+          <div class="assembled-heart"></div>
+          <p>Preparing our wedding invitation</p>
+        </div>
+      </section>
+
+      <section id="finalScreen" class="screen final-screen" aria-label="Wedding invitation">
+        <div class="final-wrap">
+          <article id="invitationCard" class="invitation-card">
+            <div class="invitation-content">
+              <div class="invitation-copy-panel">
+                <p class="save-date">Save The Date</p>
+                <h2>
+                  <span>Hpone Pyae Ko Ko &amp; Wai Wai Khaing</span>
+                </h2>
+                <p class="wedding-label">Wedding Invitation</p>
+                <p class="invite-copy">
+                  With joyful hearts, we invite you to celebrate our love, our vows, and the
+                  beautiful beginning of forever together.
+                </p>
+                <div class="invitation-details">
+                  <p>
+                    <strong>Groom</strong>
+                    <span>Hpone Pyae Ko Ko</span>
+                  </p>
+                  <p>
+                    <strong>Bride</strong>
+                    <span>Wai Wai Khaing</span>
+                  </p>
+                  <p>
+                    <strong>Date</strong>
+                    <span id="finalDate">October 18, 2026</span>
+                  </p>
+                  <p>
+                    <strong>Venue</strong>
+                    <span id="finalVenue">Luxury Hotel</span>
+                  </p>
+                </div>
+                <p class="signature">With love, always</p>
+              </div>
+            </div>
+          </article>
+          <button id="downloadButton" class="download-button" type="button">
+            <i data-lucide="download"></i>
+            <span>Download Invitation</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
