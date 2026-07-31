@@ -905,8 +905,23 @@ svg {
   }
 
   .invitation-content {
-    grid-template-columns: 47% 1fr;
-    padding: 9% 8% 10% 7%;
+    grid-template-columns: 1fr;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(1rem, 5vw, 1.8rem) clamp(0.8rem, 4vw, 1.2rem);
+    text-align: center;
+  }
+
+  .invitation-copy-panel,
+  .invitation-right {
+    width: 100%;
+    padding: 0.75rem 0.75rem 0.35rem;
+    justify-self: center;
+    align-items: center;
+  }
+
+  .couple-names {
+    width: 100%;
   }
 }
 
@@ -953,9 +968,26 @@ svg {
     font-size: 0.72rem;
   }
 
+  .couple-names {
+    width: 100%;
+  }
+
+  .save-date {
+    font-size: 1.25rem;
+  }
+
   .wedding-label {
     margin-bottom: 0.35rem;
     font-size: 0.58rem;
+  }
+
+  .invitation-details {
+    width: 100%;
+    gap: 0.3rem;
+  }
+
+  .invitation-details span {
+    font-size: 0.9rem;
   }
 
   .signature {
